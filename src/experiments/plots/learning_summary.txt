@@ -1,0 +1,19 @@
+LEARNING CURVE SUMMARY
+==============================
+
+Total Episodes: 100
+Final EM Score: 1.000
+Final F1 Score: 1.000
+Final Steps: 6
+Final Reward: 1.020
+Final Epsilon: 0.300
+
+Best EM Score: 1.000 (Episode 0)
+Best F1 Score: 1.000 (Episode 0)
+Best Reward: 1.620 (Episode 62)
+
+Final Moving Averages (last 10 episodes):
+  EM Score: 1.000
+  F1 Score: 1.000
+  Steps: 5.0
+  Reward: 0.796

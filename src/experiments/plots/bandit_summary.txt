@@ -1,0 +1,16 @@
+BANDIT ARM USAGE SUMMARY
+==============================
+
+Final Arm Counts:
+  Gov: 17
+  Edu: 17
+  News: 17
+  Blog: 16
+  Forum: 16
+
+Arm Usage Percentages:
+  Gov: 20.5%
+  Edu: 20.5%
+  News: 20.5%
+  Blog: 19.3%
+  Forum: 19.3%
